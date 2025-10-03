@@ -33,6 +33,7 @@ stopBtn.addEventListener('click', stopSounds);
 buttons.appendChild(stopBtn);
 
 // Pause & reset all
+// Pause & reset all
 function stopSounds() {
   sounds.forEach((sound) => {
     const el = document.getElementById(sound);
